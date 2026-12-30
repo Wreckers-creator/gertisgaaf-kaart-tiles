@@ -1,0 +1,8 @@
+GTA VI Map Tiles (CC BY 4.0) — GTADB.ORG and contributors — https://map.gtadb.org
+Source: github.com/rolux/gtadb.org, tile set "day" (maps/tiles/6/day), branch main,
+downloaded 30 December 2026 as individual files.
+Changes made by GertisGaaf: tiles re-encoded from JPEG to WebP (quality 90) and
+reorganised from the source naming "{z},{row},{col}.jpg" (flat folder per zoom)
+to "{z}/{y}/{x}.webp" (y = row, x = col). No tile content was altered.
+Unofficial fan site, not affiliated with Rockstar Games.
+License: https://creativecommons.org/licenses/by/4.0/
